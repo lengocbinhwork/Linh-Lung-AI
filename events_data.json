@@ -1,0 +1,165 @@
+{
+  "bangchien": {
+    "role_id": 1576218045251067934,
+    "weekday": 5,
+    "start_hour": 19,
+    "start_minute": 55,
+    "chat_duration_sec": 300
+  },
+  "holiday_greeting_role_id": 1576218045251067934,
+  "holiday_active_duration_sec": 120,
+  "reminder_active_duration_sec": 30,
+  "GUILD_REMINDER_EVENTS": [
+    {
+      "id": "van_chuyen_bang_daily",
+      "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+      "at": "05:00",
+      "delay_sec": 6,
+      "mention_role": true,
+      "mention_once": true,
+      "free_chat_turns": 0,
+      "messages": [
+        [
+          "char_1",
+          "<@&1576218045251067934> 05:00 làm mới Vận Chuyển Bang (1/1 mỗi ngày) rồi nè! Dậy sớm chạy chuyến đầu ngày cho nhẹ đầu đi AYin ơi."
+        ],
+        [
+          "char_2",
+          "Đúng 5 giờ sáng đã điểm danh rồi à Jessica? Mọi người nhớ nhận đủ lượt Vận Chuyển Bang trong ngày, đừng để quên tới khuya."
+        ]
+      ]
+    },
+    {
+      "id": "phieu_bat_giang_ho_t2",
+      "days": ["mon"],
+      "at": "05:05",
+      "delay_sec": 6,
+      "mention_role": true,
+      "mention_once": true,
+      "free_chat_turns": 0,
+      "messages": [
+        [
+          "char_1",
+          "<@&1576218045251067934> Đầu tuần Thứ Hai lúc 05:00 đã làm mới Phiêu Bạt Giang Hồ (0/2 lượt/tuần) rồi! Ai lên kế hoạch đi đủ 2 lượt tuần này chưa nè?"
+        ],
+        [
+          "char_2",
+          "Phiêu Bạt Giang Hồ làm mới mỗi 5:00 Thứ Hai, mỗi tuần có 2 lượt. Sắp xếp thời gian làm sớm để cuối tuần khỏi dồn việc."
+        ]
+      ]
+    },
+    {
+      "id": "ai_la_gian_diep_daily",
+      "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"],
+      "at": "09:50",
+      "delay_sec": 6,
+      "mention_role": true,
+      "mention_once": true,
+      "free_chat_turns": 4,
+      "free_chat_delay_sec": 12,
+      "free_chat_topic": "hoạt động Ai Là Gián Điệp (mở 10:00 mỗi ngày, ghép đội cùng bang, suy luận và bắt gián điệp)",
+      "messages": [
+        [
+          "char_1",
+          "<@&1576218045251067934> 10:00 mở hoạt động Ai Là Gián Điệp rồi nè! Ai rảnh thì vào ghép đội đi cùng cả nhà cho vui nhé."
+        ],
+        [
+          "char_2",
+          "Còn 10 phút nữa là mở Ai Là Gián Điệp. Nhìn kỹ cách nói chuyện của từng người, đừng để gián điệp dắt mũi."
+        ]
+      ]
+    },
+    {
+      "id": "giai_dau_bang_hoi_sat",
+      "days": ["sat"],
+      "at": "19:50",
+      "delay_sec": 6,
+      "mention_role": true,
+      "mention_once": true,
+      "free_chat_turns": 4,
+      "free_chat_delay_sec": 12,
+      "free_chat_topic": "Giải Đấu Bang Hội (mở 20:00 tối Thứ Bảy, phối hợp tổ đội, chiến thuật, trang bị/nội công và sĩ khí bang Linh Lung)",
+      "messages": [
+        [
+          "char_1",
+          "<@&1576218045251067934> 20:00 tối Thứ Bảy bắt đầu Giải Đấu Bang Hội rồi cả nhà ơi! Mọi người kiểm tra lại trang bị, nội công và vào điểm danh sớm nhé."
+        ],
+        [
+          "char_2",
+          "Sắp tới giờ Giải Đấu Bang Hội. Vào đúng vị trí, giữ kỷ luật tổ đội, đánh cho ra dáng người Linh Lung."
+        ]
+      ]
+    },
+    {
+      "id": "giai_cuu_my_nhan_next_sat",
+      "dates": ["2026-12-19"],
+      "at": "20:00",
+      "delay_sec": 6,
+      "mention_role": true,
+      "mention_once": true,
+      "free_chat_turns": 2,
+      "free_chat_delay_sec": 10,
+      "free_chat_topic": "Giải Cứu Mỹ Nhân (20:10 tối Thứ Bảy 2026-12-19, tập trung tổ đội bang Linh Lung)",
+      "messages": [
+        [
+          "char_1",
+          "<@&1576218045251067934> 20:10 tối Thứ Bảy tuần sau (2026-12-19) là tới mốc hoạt động Giải Cứu Mỹ Nhân của bang rồi nè! Các đồng môn chuẩn bị đội hình sẵn sàng để vào tham gia cùng nhau nhé."
+        ],
+        [
+          "char_2",
+          "Còn 10 phút tới Giải Cứu Mỹ Nhân. Tập trung tổ đội cho gọn, vào trận đừng để lỡ nhịp."
+        ]
+      ]
+    }
+  ],
+  "HOLIDAY_EVENTS": [
+    {
+      "id": "noel_2026",
+      "at": "2026-12-25 00:00",
+      "delay_sec": 6,
+      "mention_role": true,
+      "messages": [
+        [
+          "char_1",
+          "<@&1576218045251067934> Tuyết giang hồ nhẹ rơi mà nhà Linh Lung vẫn rộn ràng ấm áp quá nè! Chúc cả bang một mùa Giáng sinh an lành, đi kỳ ngộ gặp nhiều duyên lành và nhận thật nhiều quà xinh nhé."
+        ],
+        [
+          "char_2",
+          "Đêm Giáng sinh không ai được trốn lịch tổ đội hay điểm danh đâu đấy! Chúc cả nhà Linh Lung mùa lễ vui vẻ, tay chắc kiếm sáng, đánh đâu thắng đó."
+        ]
+      ]
+    },
+    {
+      "id": "tet_duong_lich_2027",
+      "at": "2027-01-01 00:00",
+      "delay_sec": 6,
+      "mention_role": true,
+      "messages": [
+        [
+          "char_1",
+          "<@&1576218045251067934> Năm mới 2027 gõ cửa rồi cả nhà Linh Lung ơi! Chúc chư vị đồng môn một năm mới rạng rỡ, vào game mượt mà, mở kỳ ngộ nào cũng trúng lớn nhé."
+        ],
+        [
+          "char_2",
+          "Sang năm mới kỷ cương giữ vững nhưng niềm vui phải nhân đôi! Chúc cả nhà Linh Lung bước sang năm 2027 sức khỏe dồi dào, tổ đội ăn ý, chiến trường bách chiến bách thắng."
+        ]
+      ]
+    },
+    {
+      "id": "tet_nguyen_dan_2027",
+      "at": "2027-02-06 00:00",
+      "delay_sec": 6,
+      "mention_role": true,
+      "messages": [
+        [
+          "char_1",
+          "<@&1576218045251067934> Pháo hoa rực rỡ khắp giang hồ, năm mới Bính Ngọ đã tới nhà Linh Lung rồi! Chúc cả bang năm mới an khang thịnh vượng, vạn sự như ý, tài lộc đầy túi và duyên lành ngập lối."
+        ],
+        [
+          "char_2",
+          "Đầu xuân năm mới khai bút khai kiếm, chúc cả nhà Linh Lung một năm Bính Ngọ mã đáo thành công! Đi phó bản rớt đồ xịn, đi bang chiến thắng giòn giã, cả năm vui vẻ sum vầy."
+        ]
+      ]
+    }
+  ]
+}
