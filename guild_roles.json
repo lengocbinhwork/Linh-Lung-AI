@@ -1,0 +1,20 @@
+{
+  "guild_roles": {
+    "de_tu_linh_lung": {
+      "name": "Đệ tử Linh Lung",
+      "id": 1576218045251067934
+    },
+    "phong_chu": {
+      "name": "Phong chủ",
+      "id": 1576217199079596153
+    },
+    "pho_cac_chu": {
+      "name": "Phó Các Chủ",
+      "id": 1576215327514169485
+    },
+    "cac_chu": {
+      "name": "Các chủ",
+      "id": 1576214977767809186
+    }
+  }
+}
